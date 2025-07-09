@@ -1,0 +1,1 @@
+Today we got most of the individual parts of the drone project ready and started laser cutting the different parts of our box. We started aseembluing the electronic circuit for the ground and started finalizing the code between our esp 32s.
