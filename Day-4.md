@@ -1,0 +1,1 @@
+Today, our group completed the electronics required for our servo motor to move clockwise and anticlockwise through the use of two buttons. We lasercut our box as well and assembled it. The box will be mounted to the drone to drop our products. We conducted durability tests and weight tests on the drone as well.
