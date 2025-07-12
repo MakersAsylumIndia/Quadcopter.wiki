@@ -1,0 +1,1 @@
+On Day 5 we completed the electronics and finished the box, however during testing our drone was nto able to withstand the weight of our load due to this tomorrow we will have to find ways to reduce weight.
